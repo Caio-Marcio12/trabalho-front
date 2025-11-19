@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+:root {
+    --azul: #092b6a;
+    --dourado: #e1b45b;
+    --claro: #d9ecff;
+    --cinza: #555;
+}
+
+/* CABEÇALHO */
+header {
+    background: var(--azul);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+header img {
+    height: 50px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    font-weight: 600;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: var(--dourado);
+}
+
+/* CONTEÚDO GERAL */
+main {
+    padding: 60px;
+    background: var(--claro);
+    min-height: 70vh;
+}
+
+/* SOBRE */
+.sobre {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.sobre .texto {
+    flex: 1;
+}
+
+.sobre h1 {
+    color: var(--azul);
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    margin-bottom: 10px;
+    color: var(--cinza);
+    line-height: 1.6;
+}
+
+.sobre img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* SERVIÇOS */
+.servicos h1 {
+    color: var(--azul);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.servico {
+    margin-bottom: 40px;
+}
+
+.servico h2 {
+    color: var(--dourado);
+    margin-bottom: 15px;
+}
+
+.planos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.plano {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    width: 180px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.plano h3 {
+    color: var(--azul);
+    margin-bottom: 10px;
+}
+
+.aniversario ul {
+    list-style: disc inside;
+    margin-top: 10px;
+    color: var(--cinza);
+}
+
+/* CONTATO */
+.contato-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.whatsapp img {
+    width: 100px;
+    margin: 10px 0;
+}
+
+/* RODAPÉ */
+footer {
+    background: #eaeaea;
+    color: var(--cinza);
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+footer a {
+    color: var(--azul);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--dourado);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+.localizacao-wrapper{
+  display: flex;
+  gap: 24px;
+  align-items: stretch; /* faz os filhos terem mesma altura */
+  flex-wrap: wrap;
+}
+
+/* iframe e bloco de ações terão largura e altura iguais */
+.localizacao-wrapper iframe,
+.localizacao-wrapper .contato-actions{
+  flex: 1 1 320px;    /* colunas de largura igual */
+  min-width: 260px;
+  height: 450px;      /* mesma altura do mapa */
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.localizacao-wrapper iframe{
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* conteúdo das ações centralizado e com espaçamento */
+.contato-actions{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  padding: 16px;
+  background: transparent; /* remover caixa branca */
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+/* tamanhos das imagens (ícone insta e whatsapp) */
+.contato-actions img{
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* estilo do botão caso use texto em vez da imagem */
+.btn-whatsapp{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  background: #25D366;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+/* responsivo: empilha em telas pequenas e ajusta alturas */
+@media (max-width: 700px){
+  .localizacao-wrapper{ flex-direction: column; }
+  .localizacao-wrapper iframe,
+  .localizacao-wrapper .contato-actions{
+    height: auto;
+    flex: 1 1 100%;
+  }
+}
+
+/* ícone do Instagram */
+.redes-sociais img{
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+}
+
+/* acessibilidade: tamanho legível e foco */
+body{
+  font-size: 16px; /* garante legibilidade mínima */
+}
+
+/* skip link (visível ao focar) */
+.skip-link{
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  background: #000;
+  color: #fff;
+  padding: 8px 12px;
+  z-index: 1000;
+}
+.skip-link:focus{
+  left: 10px;
+  top: 10px;
+  width: auto;
+  height: auto;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+/* foco visível geral */
+a:focus, button:focus, input:focus, textarea:focus {
+  outline: 3px solid #ffd966; /* alto contraste para foco */
+  outline-offset: 2px;
+}

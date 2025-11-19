@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arena 61 - Serviços</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+  <div class="logo">
+    <img src="img/logo =arena61.jpg" alt="Logo Arena 61">
+  </div>
+  <nav>
+    <a href="index.html" class="ativo">SOBRE</a>
+    <a href="servicos.html">SERVIÇOS</a>
+    <a href="contato.html">CONTATO</a>
+  </nav>
+</header>
+
+    <main class="servicos">
+        <h1>Nossos Serviços</h1>
+
+        <div class="servico">
+            <h2>🏐 Vôlei de Praia</h2>
+            <div class="planos">
+                <div class="plano">
+                    <h3>2x na semana</h3>
+                    <p>MENSAL R$225<br>TRIMESTRAL R$215<br>SEMESTRAL R$205</p>
+                </div>
+                <div class="plano">
+                    <h3>3x na semana</h3>
+                    <p>MENSAL R$235<br>TRIMESTRAL R$225<br>SEMESTRAL R$215</p>
+                </div>
+                <div class="plano">
+                    <h3>4x na semana</h3>
+                    <p>MENSAL R$245<br>TRIMESTRAL R$235<br>SEMESTRAL R$225</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="servico">
+            <h2>⚽ Futvôlei</h2>
+            <div class="planos">
+                <div class="plano">
+                    <h3>2x na semana</h3>
+                    <p>MENSAL R$260<br>TRIMESTRAL R$240<br>SEMESTRAL R$220</p>
+                </div>
+                <div class="plano">
+                    <h3>3x na semana</h3>
+                    <p>MENSAL R$350<br>TRIMESTRAL R$320<br>SEMESTRAL R$290</p>
+                </div>
+                <div class="plano">
+                    <h3>4x na semana</h3>
+                    <p>MENSAL R$400<br>TRIMESTRAL R$380<br>SEMESTRAL R$350</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="servico">
+            <h2>🏟️ Campo Society (Aluguel)</h2>
+            <div class="planos">
+                <div class="plano"><h3>1 hora</h3><p>R$180</p></div>
+                <div class="plano"><h3>1h30</h3><p>R$260</p></div>
+                <div class="plano"><h3>2 horas</h3><p>R$330</p></div>
+            </div>
+        </div>
+
+        <div class="servico">
+            <h2>🎉 Festas de Aniversário</h2>
+            <div class="aniversario">
+                <p><strong>R$89 por pessoa</strong> — mínimo de 28 convidados e 4h de evento.</p>
+                <ul>
+                    <li>Espaço amplo e arejado</li>
+                    <li>Organização personalizada</li>
+                    <li>2 garçons durante todo o evento</li>
+                    <li>Buffet de salgados</li>
+                    <li>Campo society disponível</li>
+                    <li>Monitor para mini campeonatos infantis</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+<!-- Componente: footer — rodapé do site -->
+<footer>
+  <p>&copy; <span id="ano"></span> Arena 61 — Todos os direitos reservados.</p>
+  <p><a href="index.html">Voltar ao início</a></p>
+</footer>
+    <script src="js/componentes.js"></script>
+    <script>
+        (async function(){
+            await carregarComponente('componentes/header.html', '#header-container');
+            await carregarComponente('componentes/footer.html', '#footer-container');
+            const s = document.createElement('script');
+            s.src = 'script.js';
+            document.body.appendChild(s);
+        })();
+    </script>
+</body>
+</html>
